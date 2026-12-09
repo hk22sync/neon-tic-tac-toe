@@ -2,7 +2,7 @@ body { margin: 0; }
 #root { width: 100%; max-width: none; min-height: 100svh; border: 0; text-align: center; }
 
 .game {
-  min-height: 100vh;
+  min-height: 100svh;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
@@ -17,6 +17,22 @@ body { margin: 0; }
     radial-gradient(ellipse at 90% 90%, #bd3c75 0, transparent 35%),
     linear-gradient(135deg, #171536, #25205a 55%, #301c51);
 }
+
+.game-footer {
+  margin-top: auto;
+  padding-top: 22px;
+  color: #fff8edb3;
+  font-size: 0.9rem;
+}
+
+.game-footer a {
+  color: #ffe59a;
+  font-weight: 800;
+  text-decoration-color: #ffe59a80;
+  text-underline-offset: 3px;
+}
+
+.game-footer a:hover { color: #fff8ed; }
 
 .game h1 {
   margin: 0 0 12px;

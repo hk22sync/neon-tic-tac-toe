@@ -179,6 +179,16 @@ function Board() {
           </div>
         </>
       )}
+      <footer className="game-footer">
+        Created by{" "}
+        <a
+          href="https://www.linkedin.com/in/himanshu-kumar-ba5469117/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Himanshu
+        </a>
+      </footer>
     </main>
   );
 }
